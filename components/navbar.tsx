@@ -79,7 +79,7 @@ export function Navbar() {
   const navItems = [
     { name: "Home Test", href: "#home" },
     { name: "About Test", href: "#about" },
-    { name: "Work", href: "#work" },
+    { name: "Work Test", href: "#work" },
     { name: "Contact", href: "#contact" },
   ];
 
